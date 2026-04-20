@@ -1,0 +1,34 @@
+{
+  "build": {
+    "beforeBuildCommand": "pnpm build",
+    "beforeDevCommand": "pnpm dev",
+    "devPath": "http://localhost:1420",
+    "distDir": "../dist"
+  },
+  "package": {
+    "productName": "ExportTweetsToPDF Ultra",
+    "version": "0.1.0"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false,
+      "dialog": {
+        "open": true
+      }
+    },
+    "bundle": {
+      "active": true,
+      "identifier": "com.tanbq.exporttweetstopdf.ultra",
+      "icon": [],
+      "resources": ["../python/engine.py"]
+    },
+    "windows": [
+      {
+        "title": "ExportTweetsToPDF Ultra",
+        "width": 920,
+        "height": 680,
+        "resizable": true
+      }
+    ]
+  }
+}

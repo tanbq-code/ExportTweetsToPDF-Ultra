@@ -1,0 +1,25 @@
+node_modules/
+dist/
+output/
+src-tauri/target/
+
+# Python engine / tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env / editors
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
